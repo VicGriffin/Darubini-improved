@@ -1,0 +1,129 @@
+/* Improved programs section styling */
+#programs {
+  padding: 3rem 1rem;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e8f5f3 100%);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.programs-section {
+  text-align: center;
+}
+
+.programs-section h2 {
+  font-size: 2.5rem;
+  color: #003d34;
+  margin-bottom: 3rem;
+  font-weight: 700;
+}
+
+/* Enhanced program card design */
+.program {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  text-align: center;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.program:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 24px rgba(0, 61, 52, 0.15);
+}
+
+.program img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  background: linear-gradient(135deg, #e0f2f1 0%, #b2dfdb 100%);
+}
+
+.program h3 {
+  font-size: 1.25rem;
+  color: #003d34;
+  padding: 1rem 1rem 0.5rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+.program p {
+  font-size: 0.95rem;
+  color: #666;
+  padding: 0.5rem 1rem;
+  flex-grow: 1;
+  line-height: 1.6;
+}
+
+.program a {
+  color: #009688;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  padding: 0.75rem 1rem 1rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.program a::after {
+  content: "";
+  position: absolute;
+  bottom: 0.75rem;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: #009688;
+  transition: width 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.program a:hover::after {
+  width: 80%;
+}
+
+.program a:hover {
+  color: #00796b;
+}
+
+@media (max-width: 768px) {
+  #programs {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem 1rem;
+  }
+
+  .programs-section h2 {
+    font-size: 1.75rem;
+  }
+
+  .program img {
+    height: 180px;
+  }
+
+  .program h3 {
+    font-size: 1.1rem;
+  }
+
+  .program p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #programs {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.5rem 0.75rem;
+  }
+
+  .programs-section h2 {
+    font-size: 1.5rem;
+  }
+}

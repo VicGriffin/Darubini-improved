@@ -1,0 +1,111 @@
+.enrollment-form {
+  max-width: 640px;
+  margin: 3rem auto;
+  padding: 2.5rem 2.25rem;
+  border-radius: 18px;
+  background: radial-gradient(circle at top left, #e0f2f1 0, #f8fafc 55%, #ffffff 100%);
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.1);
+}
+
+.enrollment-form h2 {
+  text-align: center;
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  color: #003d34;
+}
+
+.enrollment-subtitle {
+  text-align: center;
+  margin: 0 0 2rem;
+  font-size: 0.98rem;
+  color: #4b5563;
+  line-height: 1.7;
+}
+
+.enrollment-form-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.form-field input,
+.form-field select {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  border-radius: 10px;
+  border: 1px solid #cbd5e0;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  background-color: #ffffff;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+  border-color: #009688;
+  box-shadow: 0 0 0 3px rgba(0, 150, 136, 0.16);
+  background-color: #f9fffe;
+}
+
+.error-text {
+  margin-top: 0.25rem;
+  font-size: 0.82rem;
+  color: #b91c1c;
+}
+
+.enrollment-submit {
+  margin-top: 0.75rem;
+  padding: 0.8rem 1.4rem;
+  background: linear-gradient(135deg, #009688, #00796b);
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  border-radius: 999px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+  width: 100%;
+}
+
+.enrollment-submit:hover:enabled {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(0, 150, 136, 0.35);
+}
+
+.enrollment-submit:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+@media (max-width: 768px) {
+  .enrollment-form {
+    margin: 2.5rem 1rem;
+    padding: 2rem 1.5rem;
+  }
+
+  .enrollment-form h2 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .enrollment-form {
+    margin: 2rem 0.75rem;
+    padding: 1.75rem 1.25rem;
+  }
+
+  .enrollment-subtitle {
+    font-size: 0.9rem;
+  }
+}

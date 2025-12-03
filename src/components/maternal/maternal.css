@@ -1,0 +1,63 @@
+.maternal {
+  background-color: #003d34;
+  color: #ffffff; 
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+.maternal-health-programs{
+  display: flex;
+  background-color: #f0f8ff;
+  color: #003d34; 
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  line-height: 1.6; 
+}
+.maternal-health-programs img{  
+  left: 50;
+  top: 10;
+  width: 500px;
+  height: 100vh;
+  object-fit: cover;
+  border-radius: 0 10px 10px 0;
+}
+.more-programs{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #014e4260;
+  height: fit-content;
+  width: 400px;
+}
+.more-content{
+  height: 100px;
+  display: flex;
+}
+.more-content img{
+  height: 60px;
+  width: 50px;
+  border-radius: 5px;
+}
+.more-content p{
+  font-size: 12px;
+}
+.more-programs a{
+  font-size: 12px;
+}
+
+@media (max-width: 800px) {
+  .maternal-health-programs {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .maternal-health-programs img {
+    width: 100%;
+    height: auto;
+    position: relative;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+}

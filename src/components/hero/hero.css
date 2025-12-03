@@ -1,0 +1,120 @@
+/* Enhanced hero banner with better contrast and spacing */
+.banner {
+  background: linear-gradient(rgba(0, 61, 52, 0.6), rgba(0, 61, 52, 0.4)), url("../../assets/back3.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  text-align: center;
+  padding: 8rem 2rem;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  max-width: 700px;
+  padding: 3rem;
+  text-align: center;
+}
+
+.banner-content h2 {
+  font-size: 3rem;
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+  margin-bottom: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.banner-content p {
+  font-size: 1.25rem;
+  color: #e0f2f1;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Improved button styling */
+.button-hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.button-hero button {
+  padding: 0.9rem 2rem;
+  border-radius: 8px;
+  background-color: #009688;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 2px solid #009688;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.button-hero button:hover {
+  background-color: #fff;
+  color: #009688;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.button-hero button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .banner {
+    padding: 6rem 1.5rem;
+    min-height: 400px;
+  }
+
+  .banner-content {
+    padding: 2rem;
+  }
+
+  .banner-content h2 {
+    font-size: 2rem;
+  }
+
+  .banner-content p {
+    font-size: 1rem;
+  }
+
+  .button-hero button {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner {
+    padding: 4rem 1rem;
+    min-height: 300px;
+  }
+
+  .banner-content {
+    padding: 1.5rem;
+  }
+
+  .banner-content h2 {
+    font-size: 1.5rem;
+  }
+
+  .banner-content p {
+    font-size: 0.9rem;
+  }
+
+  .button-hero button {
+    padding: 0.65rem 1.25rem;
+    font-size: 0.85rem;
+  }
+}

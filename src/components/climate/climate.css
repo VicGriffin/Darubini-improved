@@ -1,0 +1,86 @@
+.climate {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  background-color: #f0f8ff;
+  color: #003d34; 
+  font-family: 'Arial', sans-serif;
+  padding: 2rem;
+  line-height: 1.6;
+}
+
+.climate img {
+  width: 100%;
+  max-width: 400px; 
+  border-radius: 0.5rem;
+  margin-right: 2rem; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.content {
+  margin-left: -5px;
+  max-width: 800px; 
+  padding: 1rem;
+}
+
+.climate-info {
+  text-align: left;
+}
+
+h3 {
+  color: #003d34; 
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  border-bottom: 2px solid #003d34;
+  padding-bottom: 0.5rem;
+}
+
+p {
+  margin-bottom: 1.5rem;
+  text-align: justify;
+}
+
+p:first-of-type {
+  margin-top: 1.5rem;
+}
+.more-programs{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #014e4260;
+  height: fit-content;
+  width: 400px;
+}
+.more-content{
+  height: 100px;
+  display: flex;
+}
+.more-content img{
+  height: 60px;
+  width: 50px;
+  border-radius: 5px;
+}
+.more-content p{
+  font-size: 12px;
+}
+.more-programs a{
+  font-size: 12px;
+}
+
+
+@media (max-width: 768px) {
+  .climate {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .climate img {
+    margin-right: 0;
+    margin-bottom: 1.5rem;
+  }
+
+  .content {
+    padding: 1rem;
+  }
+}
