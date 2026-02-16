@@ -1,0 +1,426 @@
+/* Online Programs Section */
+.online-programs {
+  padding: 4rem 1rem;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e8f5f4 100%);
+  min-height: 100vh;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+.programs-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.programs-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.programs-header h2 {
+  font-size: 2.8rem;
+  background: linear-gradient(135deg, #003d34, #009688, #4ECDC4);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1rem;
+  animation: gradientShift 4s ease infinite;
+}
+
+.programs-header p {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* Filter Section */
+.filter-section {
+  text-align: center;
+  margin-bottom: 3rem;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.filter-section h3 {
+  font-size: 1.5rem;
+  color: #003d34;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.filter-btn {
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #009688;
+  background: white;
+  color: #009688;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: 0.95rem;
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.filter-btn:hover {
+  background: #009688;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 150, 136, 0.2);
+}
+
+.filter-btn.active {
+  background: linear-gradient(135deg, #009688, #4ECDC4);
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 8px 20px rgba(0, 150, 136, 0.3);
+  transform: scale(1.05);
+}
+
+.filter-btn.active:hover {
+  transform: scale(1.08) translateY(-2px);
+}
+
+/* Programs Grid */
+.programs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.online-program-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  animation: fadeInUp 0.8s ease-out forwards;
+  position: relative;
+  border-top: 4px solid transparent;
+}
+
+.online-program-card:nth-child(1) {
+  border-top-color: #009688;
+}
+
+.online-program-card:nth-child(2) {
+  border-top-color: #4ECDC4;
+}
+
+.online-program-card:nth-child(3) {
+  border-top-color: #FFE66D;
+}
+
+.online-program-card:nth-child(4) {
+  border-top-color: #FF6B6B;
+}
+
+.online-program-card:nth-child(5) {
+  border-top-color: #95E1D3;
+}
+
+.online-program-card:nth-child(6) {
+  border-top-color: #00796b;
+}
+
+.online-program-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background: linear-gradient(135deg, rgba(0, 150, 136, 0.05), rgba(78, 205, 196, 0.05));
+  transition: height 0.3s ease;
+  z-index: 0;
+}
+
+.online-program-card:hover::before {
+  height: 100%;
+}
+
+.online-program-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 16px 40px rgba(0, 150, 136, 0.2);
+}
+
+/* Program Image Wrapper */
+.program-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  background: linear-gradient(135deg, #e0f2f1, #b2dfdb);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.program-emoji {
+  font-size: 4rem;
+  animation: float 3s ease-in-out infinite;
+  transition: transform 0.3s ease;
+}
+
+.online-program-card:hover .program-emoji {
+  animation: heartbeat 1.2s ease-in-out infinite;
+  transform: scale(1.1);
+}
+
+.online-program-card .badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  animation: scaleIn 0.5s ease-out;
+}
+
+/* Program Content */
+.program-content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  position: relative;
+  z-index: 1;
+}
+
+.program-content h3 {
+  font-size: 1.25rem;
+  color: #003d34;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+  transition: color 0.3s ease;
+}
+
+.online-program-card:hover .program-content h3 {
+  color: #009688;
+}
+
+.program-description {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+/* Program Meta */
+.program-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: linear-gradient(135deg, rgba(0, 150, 136, 0.05), rgba(78, 205, 196, 0.05));
+  border-radius: 8px;
+  border-left: 3px solid #009688;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  color: #555;
+  font-weight: 500;
+}
+
+.meta-icon {
+  font-size: 1.1rem;
+  animation: float 2s ease-in-out infinite;
+}
+
+.meta-item:nth-child(2) .meta-icon {
+  animation-delay: 0.5s;
+}
+
+.meta-item:nth-child(3) .meta-icon {
+  animation-delay: 1s;
+}
+
+/* Program Footer */
+.program-footer {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.enroll-btn {
+  flex: 1;
+  padding: 0.9rem 1.5rem;
+  background: linear-gradient(135deg, #009688, #4ECDC4);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.enroll-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  transition: left 0.5s ease;
+}
+
+.enroll-btn:hover::before {
+  left: 100%;
+}
+
+.enroll-btn:hover {
+  background: linear-gradient(135deg, #00796b, #3db5ad);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 150, 136, 0.3);
+}
+
+.enroll-btn:active {
+  transform: translateY(0);
+}
+
+/* No Programs Message */
+.no-programs {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.no-programs p {
+  font-size: 1.1rem;
+  color: #999;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .online-programs {
+    padding: 2rem 1rem;
+  }
+
+  .programs-header h2 {
+    font-size: 2rem;
+  }
+
+  .programs-header p {
+    font-size: 1rem;
+  }
+
+  .programs-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .filter-buttons {
+    gap: 0.5rem;
+  }
+
+  .filter-btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.85rem;
+  }
+
+  .program-image-wrapper {
+    height: 150px;
+  }
+
+  .program-emoji {
+    font-size: 3rem;
+  }
+
+  .program-content {
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .online-programs {
+    padding: 1.5rem 0.75rem;
+  }
+
+  .programs-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .programs-header p {
+    font-size: 0.9rem;
+  }
+
+  .programs-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .filter-section h3 {
+    font-size: 1.2rem;
+  }
+
+  .filter-buttons {
+    gap: 0.4rem;
+  }
+
+  .filter-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+  }
+
+  .program-image-wrapper {
+    height: 120px;
+  }
+
+  .program-emoji {
+    font-size: 2.5rem;
+  }
+
+  .program-meta {
+    padding: 0.75rem;
+    gap: 0.5rem;
+  }
+
+  .meta-item {
+    font-size: 0.85rem;
+    gap: 0.5rem;
+  }
+
+  .program-content {
+    padding: 1rem;
+  }
+
+  .program-description {
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+  }
+
+  .enroll-btn {
+    padding: 0.75rem 1.2rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* Animations - Stagger effect for multiple cards */
+.online-program-card:nth-child(1) { animation-delay: 0.1s; }
+.online-program-card:nth-child(2) { animation-delay: 0.2s; }
+.online-program-card:nth-child(3) { animation-delay: 0.3s; }
+.online-program-card:nth-child(4) { animation-delay: 0.4s; }
+.online-program-card:nth-child(5) { animation-delay: 0.5s; }
+.online-program-card:nth-child(6) { animation-delay: 0.6s; }

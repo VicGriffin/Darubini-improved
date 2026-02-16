@@ -1,4 +1,4 @@
-/* Improved programs section styling */
+/* Improved programs section styling with vibrant animations */
 #programs {
   padding: 3rem 1rem;
   background: linear-gradient(135deg, #f8f9fa 0%, #e8f5f3 100%);
@@ -11,16 +11,22 @@
 
 .programs-section {
   text-align: center;
+  animation: fadeInUp 0.8s ease-out;
 }
 
 .programs-section h2 {
   font-size: 2.5rem;
-  color: #003d34;
+  background: linear-gradient(135deg, #003d34, #009688, #4ECDC4);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
   margin-bottom: 3rem;
   font-weight: 700;
+  animation: gradientShift 4s ease infinite;
 }
 
-/* Enhanced program card design */
+/* Enhanced program card design with colorful animations */
 .program {
   background-color: #fff;
   border-radius: 12px;
@@ -31,11 +37,60 @@
   display: flex;
   flex-direction: column;
   height: 100%;
+  border-left: 4px solid transparent;
+  position: relative;
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.program:nth-child(1) {
+  animation-delay: 0.1s;
+  border-left-color: #009688;
+}
+
+.program:nth-child(2) {
+  animation-delay: 0.2s;
+  border-left-color: #4ECDC4;
+}
+
+.program:nth-child(3) {
+  animation-delay: 0.3s;
+  border-left-color: #FFE66D;
+}
+
+.program:nth-child(4) {
+  animation-delay: 0.4s;
+  border-left-color: #FF6B6B;
+}
+
+.program:nth-child(5) {
+  animation-delay: 0.5s;
+  border-left-color: #95E1D3;
+}
+
+.program:nth-child(6) {
+  animation-delay: 0.6s;
+  border-left-color: #00796b;
+}
+
+.program::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background: linear-gradient(135deg, rgba(0, 150, 136, 0.1), rgba(78, 205, 196, 0.1));
+  transition: height 0.3s ease;
+  z-index: 1;
+}
+
+.program:hover::before {
+  height: 100%;
 }
 
 .program:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 8px 24px rgba(0, 61, 52, 0.15);
+  transform: translateY(-12px);
+  box-shadow: 0 12px 36px rgba(0, 150, 136, 0.25);
 }
 
 .program img {
@@ -44,6 +99,11 @@
   object-fit: cover;
   display: block;
   background: linear-gradient(135deg, #e0f2f1 0%, #b2dfdb 100%);
+  transition: all 0.3s ease;
+}
+
+.program:hover img {
+  filter: brightness(1.1) saturate(1.1);
 }
 
 .program h3 {
@@ -52,6 +112,13 @@
   padding: 1rem 1rem 0.5rem;
   margin: 0;
   font-weight: 600;
+  position: relative;
+  z-index: 2;
+  transition: color 0.3s ease;
+}
+
+.program:hover h3 {
+  color: #009688;
 }
 
 .program p {
@@ -60,6 +127,8 @@
   padding: 0.5rem 1rem;
   flex-grow: 1;
   line-height: 1.6;
+  position: relative;
+  z-index: 2;
 }
 
 .program a {
@@ -70,6 +139,9 @@
   padding: 0.75rem 1rem 1rem;
   transition: all 0.3s ease;
   position: relative;
+  z-index: 2;
+  background: linear-gradient(135deg, transparent, rgba(0, 150, 136, 0.05), transparent);
+  border-radius: 6px;
 }
 
 .program a::after {
@@ -79,7 +151,7 @@
   left: 50%;
   width: 0;
   height: 2px;
-  background-color: #009688;
+  background: linear-gradient(90deg, #009688, #4ECDC4);
   transition: width 0.3s ease;
   transform: translateX(-50%);
 }
@@ -90,6 +162,7 @@
 
 .program a:hover {
   color: #00796b;
+  transform: scale(1.05);
 }
 
 @media (max-width: 768px) {

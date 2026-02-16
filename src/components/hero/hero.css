@@ -1,6 +1,6 @@
-/* Enhanced hero banner with better contrast and spacing */
+/* Enhanced hero banner with vibrant animations and gradients */
 .banner {
-  background: linear-gradient(rgba(0, 61, 52, 0.6), rgba(0, 61, 52, 0.4)), url("../../assets/back3.jpeg");
+  background: linear-gradient(135deg, rgba(0, 150, 136, 0.7), rgba(78, 205, 196, 0.5)), url("../../assets/back3.jpeg");
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
@@ -10,6 +10,27 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Animated background overlay */
+.banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(45deg, 
+    rgba(0, 150, 136, 0.1) 0%, 
+    rgba(78, 205, 196, 0.1) 25%, 
+    rgba(255, 107, 107, 0.05) 50%, 
+    rgba(255, 230, 109, 0.05) 75%,
+    rgba(0, 150, 136, 0.1) 100%);
+  background-size: 200% 200%;
+  animation: gradientShift 8s ease infinite;
+  pointer-events: none;
 }
 
 .banner-content {
@@ -20,15 +41,19 @@
   max-width: 700px;
   padding: 3rem;
   text-align: center;
+  position: relative;
+  z-index: 1;
+  animation: fadeInUp 1s ease-out;
 }
 
 .banner-content h2 {
   font-size: 3rem;
   color: #fff;
-  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
   margin-bottom: 1rem;
   font-weight: 700;
   letter-spacing: -0.5px;
+  animation: slideInDown 0.8s ease-out;
 }
 
 .banner-content p {
@@ -36,7 +61,43 @@
   color: #e0f2f1;
   line-height: 1.7;
   margin-bottom: 2rem;
-  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  animation: fadeInUp 1s ease-out 0.3s backwards;
+}
+
+/* Floating accent elements */
+.banner-accent {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.1;
+  animation: float 6s ease-in-out infinite;
+}
+
+.banner-accent-1 {
+  width: 100px;
+  height: 100px;
+  background: #FFE66D;
+  top: 10%;
+  left: 5%;
+  animation-delay: 0s;
+}
+
+.banner-accent-2 {
+  width: 150px;
+  height: 150px;
+  background: #4ECDC4;
+  bottom: 10%;
+  right: 5%;
+  animation-delay: 2s;
+}
+
+.banner-accent-3 {
+  width: 80px;
+  height: 80px;
+  background: #FF6B6B;
+  top: 50%;
+  right: 15%;
+  animation-delay: 4s;
 }
 
 /* Improved button styling */
@@ -49,26 +110,115 @@
 .button-hero button {
   padding: 0.9rem 2rem;
   border-radius: 8px;
-  background-color: #009688;
+  background: linear-gradient(135deg, #009688, #4ECDC4);
   color: #fff;
   font-size: 1rem;
   font-weight: 600;
-  border: 2px solid #009688;
+  border: 2px solid transparent;
   cursor: pointer;
   transition: all 0.3s ease;
   text-transform: uppercase;
   letter-spacing: 0.5px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 150, 136, 0.3);
+  animation: fadeInUp 1s ease-out 0.6s backwards;
+}
+
+.button-hero button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s ease;
+}
+
+.button-hero button:hover::before {
+  left: 100%;
 }
 
 .button-hero button:hover {
-  background-color: #fff;
-  color: #009688;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  background: linear-gradient(135deg, #00796b, #3db5ad);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 150, 136, 0.4);
 }
 
 .button-hero button:active {
-  transform: translateY(0);
+  transform: translateY(-1px);
+}
+
+/* CTA Button styling */
+.cta-button {
+  padding: 1rem 2.5rem;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #009688, #4ECDC4);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 150, 136, 0.3);
+  animation: fadeInUp 1s ease-out 0.6s backwards;
+}
+
+.cta-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s ease;
+}
+
+.cta-button:hover::before {
+  left: 100%;
+}
+
+.cta-button:hover {
+  background: linear-gradient(135deg, #00796b, #3db5ad);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 150, 136, 0.4);
+}
+
+.cta-button:active {
+  transform: translateY(-1px);
+}
+
+/* Scroll Indicator */
+.scroll-indicator {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  animation: fadeInUp 1s ease-out 1s backwards;
+}
+
+.scroll-indicator span {
+  color: rgba(224, 242, 241, 0.8);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.scroll-arrow {
+  color: rgba(224, 242, 241, 0.8);
+  font-size: 1.5rem;
+  animation: float 2s ease-in-out infinite;
 }
 
 @media (max-width: 768px) {
@@ -89,9 +239,13 @@
     font-size: 1rem;
   }
 
-  .button-hero button {
-    padding: 0.75rem 1.5rem;
+  .cta-button {
+    padding: 0.85rem 2rem;
     font-size: 0.9rem;
+  }
+
+  .scroll-indicator {
+    display: none;
   }
 }
 
